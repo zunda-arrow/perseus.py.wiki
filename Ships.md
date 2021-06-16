@@ -26,18 +26,56 @@ Add `nicknames=True` to the Constructor.
 
 ### Attributes
 The stats/information for each ship is stored as attributes. Here what all of them are.
-<br>`class ship.name` - the ships name in English.
-<br>`class ship.name_en` - The ships name in English.
-<br>`class ship.name_jp` - The ships name in Japanese. 
-<br>`class ship.name_cn` - The ships name in Chinese.
-<br>`class ship.id` - The ship's id. Do not set this value, instead create a new object.
-<br>`class ship.retrofit_id` - The ship's ID after they get retrofitted. Is only different on certain ships like San Diego or Mogami.
-<br>`class ship.limit_break` - The ships limit break as a number between 0 and 3.
-<br>`class ship.stats` - Returns the ships stats as a dictionary.
-<br>`class ship.retrofit_nodes` - Returns the ship's retrofit nodes as an array of dictionaries.
-
-
-
-
+<br><br>`class ship.name` - the ships name in English.
+<br><br>`class ship.name_en` - The ships name in English.
+<br><br>`class ship.name_jp` - The ships name in Japanese. 
+<br><br>`class ship.name_cn` - The ships name in Chinese.
+<br><br>`class ship.id` - The ship's id. Do not set this value, instead create a new object.
+<br><br>`class ship.retrofit_id` - The ship's ID after they get retrofitted. Is only different on certain ships like San Diego or Mogami.
+<br><br>`class ship.hull_class` - The English name for the ship's hull class.
+<br><br>`class ship.hull_id` - The in game ID assigned to the ship's hull class.
+<br><br>`class ship.armor_type` - The English name for the ship's armor type.
+<br><br>`class ship.armor_id` - The in game ID assigned to the ship's armor type.
+<br><br>`class ship.limit_break` - The ships limit break as a number between 0 and 3.
+<br><br>`class ship.stats` - Returns the ships stats as a dictionary. Example output:
+```
+{'hp': 5257, 'fp': 178, 'trp': 0, 'aa': 365, 'avi': 0, 'rld': 156, 'acc': 157, 'eva': 97, 'spd': 33, 'luk': 0, 'asw': 154, 'oil': 12}
+```
+Subs will also have oxy. Hunting Range is not considered part of stats. Instead it is a separate attribute. 
+<br><br>`class ship.retrofit_nodes` - Returns the ship's retrofit nodes as an array of dictionaries. Example output:
+```
+[
+   {
+      "node":3601,
+      "x":0,
+      "y":1,
+      "recurrence":1,
+      "icon":"https://raw.githubusercontent.com/Drakomire/perseus-data/master/AzurLaneImages/assets/artresource/atlas/modicon/hp_1.png",
+      "next_nodes":[
+         3602,
+         3603
+      ],
+      "required_nodes":[
+         
+      ],
+      "letter":"A"
+   },
+   #Followed by the rest of the retrofit nodes
+   ...
+]
+```
+If a ship doesn't have a retrofit, this will return None.
+<br><br>`class ship.stats` - Returns the ships skins as an array of dictionaries. Example output:
+```
+[
+   {
+      "thumbnail":"https://raw.githubusercontent.com/Drakomire/perseus-data/master/AzurLaneImages/assets/artresource/atlas/squareicon/changmen.png"
+   },
+   {
+      "thumbnail":"https://raw.githubusercontent.com/Drakomire/perseus-data/master/AzurLaneImages/assets/artresource/atlas/squareicon/changmen_2.png"
+   },
+   ...
+]
+```
 
 

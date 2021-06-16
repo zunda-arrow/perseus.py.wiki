@@ -25,4 +25,19 @@ retrofit :bool
 Add `nicknames=True` to the Constructor.
 
 ### Attributes
-name
+The stats/information for each ship is stored as attributes. Here what all of them are.
+<br>`class ship.name` - the ships name in English.
+<br>`class ship.name_en` - The ships name in English.
+<br>`class ship.name_jp` - The ships name in Japanese. 
+<br>`class ship.name_cn` - The ships name in Chinese.
+<br>`class ship.id` - The ship's id. Do not set this value, instead create a new object.
+<br>`class ship.retrofit_id` - The ship's ID after they get retrofitted. Is only different on certain ships like San Diego or Mogami.
+<br>`class ship.limit_break` - The ships limit break as a number between 0 and 3.
+<br>`class ship.stats` - Returns the ships stats as a dictionary.
+<br>`class ship.retrofit_nodes` - Returns the ship's retrofit nodes as an array of dictionaries.
+
+
+
+
+
+

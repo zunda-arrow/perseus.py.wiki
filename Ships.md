@@ -65,7 +65,7 @@ Subs will also have oxy. Hunting Range is not considered part of stats. Instead 
 ]
 ```
 If a ship doesn't have a retrofit, this will return None.
-<br><br>`class ship.stats` - Returns the ships skins as an array of dictionaries. Example output:
+<br><br>`class ship.skins` - Returns the ships skins as an array of dictionaries. Example output:
 ```
 [
    {

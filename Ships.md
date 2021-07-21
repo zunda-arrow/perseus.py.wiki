@@ -1,4 +1,7 @@
-### Getting a ship object
+## The Ship Object
+The Ship object is the API's implementation of a ship. It is designed to give values that scale with the Ship Object's level, retrofit, enhancements, etc.
+
+### Getting a Ship object
 Basic
 ```python
 from perseus import Perseus
